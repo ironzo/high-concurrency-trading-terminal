@@ -119,3 +119,4 @@ As of this documentation, the project has successfully evolved and been **entire
 
 ## Legacy Status Note
 **Legacy Status & Evolution Note:** This repository contains the legacy v1.0 engine which served as the **architectural foundation** and **functional base** for the project's evolution. While the system has since been migrated to a modern NextJS stack, the core algorithmic logic, risk management strategies, and data pipeline patterns established here were transported directly to the current production version. This legacy codebase represents the "foundational fold"—the essential engineering base upon which all subsequent optimizations, modularity, and feature expansions were built.
+This repository documents the original proof-of-concept and technical foundation; subsequent production iterations evolved from this architecture are managed privately.
