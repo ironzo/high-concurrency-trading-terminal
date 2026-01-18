@@ -3,7 +3,7 @@
 ## Technical Walkthrough
 Click the image below to watch the full architectural walkthrough of the High-Concurrency Trading Terminal.
 
-[<img src="image.jpg" width="100%">](https://youtu.be/KtZ9U5nxXOQ?si=d0kJyO1PY8aprAvI)
+[<img src="image.png" width="100%">](https://youtu.be/KtZ9U5nxXOQ?si=d0kJyO1PY8aprAvI)
 
 ## Project Objective
 A robust, real-time trading engine designed to manage up to **400 concurrent symbols** across Binance Futures. Developed as a first-generation terminal, the project focuses on high-concurrency data ingestion, risk-weighted execution, and real-time portfolio orchestration. 
